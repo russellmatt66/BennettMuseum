@@ -47,6 +47,22 @@ mediaSlides:
     title: Analytic sawtooth solution to a shear-flow stabilized Z-pinch plasma
     caption: The shear-flow stabilized property of the equilibrium is strongly satisfied in an arbitrarily small pinch radius so the highly turbulent environment of a real experiment, like the 2009 Zap experiments into shear-flow stabilized Z-pinch dynamics, provides a convenient test for whether this can be meaningfully applied to real world data. The solutions here are constructed by treating each cell as a separate physical problem whose roots are solved based on this idealized model.  
     credit: https://github.com/russellmatt66/Bennett-Vorticity/blob/main/cubic/zap_2009/zap2009_sawtoothchain.py
+
+  - src: /images/evidence/general_fusion/general_fusion_all_solutions_rrmse_le_20pct.png
+    title: Sweep of shear-flow stabilized solutions to General Fusion's toroidal current density
+    caption: Solutions shown here all have positive real flow speed roots, and less than 20% RNRRMSE
+    credit: https://github.com/russellmatt66/Bennett-Vorticity/blob/main/cubic/general_fusion/plot_sweep.py
+  
+  - src: /images/evidence/general_fusion/general_fusion_all_solutions.png
+    title: Sweep of shear-flow stabilized solutions to General Fusion's toroidal current density
+    caption: Solutions shown here all have positive real flow speed roots
+    credit: https://github.com/russellmatt66/Bennett-Vorticity/blob/main/cubic/general_fusion/plot_sweep.py
+  
+  - src: /images/evidence/general_fusion/general_fusion_current_fits.png
+    title: Most accurate shear-flow stabilized solutions to General Fusion's toroidal current density
+    caption: This is the code that creates them https://github.com/russellmatt66/Bennett-Vorticity/blob/main/cubic/general_fusion/tancetti_2025.py
+    credit: https://github.com/russellmatt66/Bennett-Vorticity/blob/main/cubic/general_fusion/plot_best.py
+    
 ---
 
 ## Modelling real world systems with an idealized physics
